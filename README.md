@@ -6,6 +6,12 @@ Built with **SukiSU Nova** and **SUSFS** support.
 
 ---
 
+
+# PROJECT IS PAUSED
+Project is currently paused. I want to get the 6.6 kernel for lancelot ready for release. Meanwhile you can use MrShockwave's 4.19 kernel if you want to recieve updates.
+
+
+
 ## ⚠️ Disclaimer
 
 > This kernel is provided as-is.
